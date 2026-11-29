@@ -15,7 +15,7 @@ var apiKeySecretName = 'openweathermap-api-key'
 
 // Built-in role definition IDs.
 var acrPullRole = '7f951dda-4ed3-4680-a7ca-43fe172d538d'
-var keyVaultSecretsUserRole = '4633458b-17de-408a-b874-0f2a20b6f6d1'
+var keyVaultSecretsUserRole = '4633458b-17de-408a-b874-0445c86b69e6'
 
 resource identity 'Microsoft.ManagedIdentity/userAssignedIdentities@2023-01-31' = {
   name: 'id-mcp-${resourceToken}'
