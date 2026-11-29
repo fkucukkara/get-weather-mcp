@@ -1,7 +1,5 @@
 # Weather MCP Server
 
-[![CI](https://github.com/OWNER/get-weather-mcp-server/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/get-weather-mcp-server/actions/workflows/ci.yml)
-
 A minimal, production-minded [Model Context Protocol](https://modelcontextprotocol.io/) server built with the
 official C# SDK. It exposes one tool, `GetCurrentWeather`, backed by the
 [OpenWeatherMap Current Weather API](https://openweathermap.org/current), and is designed to be called by a
