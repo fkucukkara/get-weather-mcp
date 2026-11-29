@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Azure/azure-dev/main/schemas/v1.0/azure.yaml.json
+
+name: get-weather-mcp-server
+
+services:
+  mcp-server:
+    project: ./src/GetWeatherMCP
+    language: dotnet
+    host: containerapp
+    docker:
+      path: ../../Dockerfile
+      context: ../..
+      remoteBuild: true
